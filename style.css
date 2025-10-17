@@ -1,0 +1,101 @@
+body.dark-mode {
+  background-color: #121821 !important;
+  color: #d0d6e4 !important;
+}
+
+body.dark-mode .bg-light {
+  background-color: #1c2533 !important;
+}
+
+body.dark-mode .navbar {
+  background-color: #1d283d !important;
+}
+
+body.dark-mode .card {
+  background-color: #263145 !important;
+  border-color: #3b4a66 !important;
+  color: #d0d6e4;
+}
+
+body.dark-mode .modal-content {
+  background-color: #2c3b55 !important;
+  color: #d0d6e4 !important;
+  border-color: #445977 !important;
+}
+
+body.dark-mode .navbar-brand {
+  color: #9bcbf0 !important;
+}
+
+.card.task-card {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-left: 5px solid transparent;
+  position: relative;
+}
+
+.card.task-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+.card.task-card.completed {
+  border-left-color: #7b92ff !important;
+  opacity: 0.8;
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.card.task-card {
+  animation: fadeInUp 0.5s ease both;
+}
+
+.btn-primary {
+  background-color: #556ee6 !important;
+  border-color: #556ee6 !important;
+}
+
+.btn-primary:hover {
+  background-color: #4256bb !important;
+  border-color: #4256bb !important;
+}
+
+.badge-category.work {
+  background-color: #667eea !important;
+}
+
+.badge-category.personal {
+  background-color: #764ba2 !important;
+}
+
+.badge-category.shopping {
+  background-color: #6b46c1 !important;
+}
+
+.badge-category.others {
+  background-color: #4a5568 !important;
+}
+
+.fade-out {
+  animation: fadeOut 0.5s forwards;
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateX(50px);
+    height: 0;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+}
